@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+openai>=2.8.0
+chromadb
+sentence-transformers
+python-dotenv
+orjson
+beautifulsoup4
+lxml
+crawl4ai
+tqdm
+pytest
+pytest-asyncio
+hypothesis
