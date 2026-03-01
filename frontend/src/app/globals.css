@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Markdown rendering inside assistant chat bubbles */
+.markdown-body {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.markdown-body p {
+  margin: 0.5rem 0;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  margin: 0.75rem 0;
+  padding-left: 1.25rem;
+}
+
+.markdown-body li {
+  margin: 0.75rem 0;
+}
+
+.markdown-body li p {
+  margin: 0.25rem 0;
+}
+
+.markdown-body strong {
+  font-weight: 700;
+}
+
+.markdown-body a {
+  color: #0068b4;
+  text-decoration: underline;
+}
+
+.markdown-body a:hover {
+  color: #005a9e;
+}
+
+.markdown-body code {
+  font-size: 0.85em;
+  background: rgba(0, 0, 0, 0.06);
+  padding: 0.15em 0.3em;
+  border-radius: 3px;
+}
